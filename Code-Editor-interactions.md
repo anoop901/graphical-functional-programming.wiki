@@ -11,6 +11,11 @@ In the future, [this will be done through a sidebar](https://github.com/anoop901
 2. Move the mouse. The block will move along with the mouse.
 3. Release the mouse.
 
+# Remove a block
+
+1. Right click on a block to get the context menu.
+2. Choose "Remove".
+
 # Draw a new connection
 
 1. Bring the mouse near a block output (where the new connection will begin). A circle will appear centered at that block's output.
@@ -23,8 +28,3 @@ In the future, [this will be done through a sidebar](https://github.com/anoop901
 
 1. Bring the mouse near a connection. The connection will become less opaque and an "X" icon will appear on the connection.
 2. Click. The connection will be removed.
-
-# Remove a block
-
-1. Right click on a block to get the context menu.
-2. Choose "Remove".
