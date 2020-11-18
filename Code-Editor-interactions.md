@@ -28,3 +28,8 @@ In the future, [this will be done through a sidebar](https://github.com/anoop901
 
 1. Bring the mouse near a connection. The connection will become less opaque and an "X" icon will appear on the connection.
 2. Click. The connection will be removed.
+
+# Edit number literal or number input block
+
+1. Double click a number literal or number input block. A text input box will appear where the block is.
+2. Enter the new value into the text input box. The block's value will now be updated to the new value.
