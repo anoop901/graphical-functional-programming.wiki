@@ -51,10 +51,10 @@ Every value has a type. These are the supported types.
 These types are built out of other types.
 
 - **array[T]**: multiple values of type T in a specific order. All values
-- **struct<field1: T1, field2: T2, ...>**: a value consisting of one value from each of the types T1, T2, ...
-- **enum//case1:T1/case2:T2/...//**: a value that could be any one of the types T1, T2, ... . (If all the types are null, this represents a simple choice between multiple cases.)
+- **struct[field1: T1, field2: T2, ... ]**: a value consisting of one value from each of the types T1, T2, ...
+- **enum[case1:T1 / case2:T2 / ... ]**: a value that could be any one of the types T1, T2, ... . (If all the types are null, this represents a simple choice between multiple cases.)
 
-Each of these is not just one type, but a whole category of types. array[integer] is a different type than array[string]. Also data structures can be built out of other data structures, like `struct<foo: enum//bar:integer/baz:boolean//, qux: array[array[string]]>`
+Each of these is not just one type, but a whole category of types. array[integer] is a different type than array[string]. Also data structures can be built out of other data structures, like `struct[foo: enum[bar: integer / baz: boolean], qux: array[array[string]]>`
 
 ## Blocks
 
