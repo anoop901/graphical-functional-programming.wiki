@@ -40,11 +40,11 @@ Every value has a type. These are the supported types.
 
 ### Primitive types
 
-- **integer**: any integer (no limits)
+- **integer**: any integer (no limits). Example values: `3`, `52`, `-18`, `123456789`
 - **boolean**: `true` or `false`
-- **string**: a unicode string
-- **character**: a unicode code point
-- **null**: `null` is the only value of this type. This type is used when a data type needs to be specified but no actual value needs to be communicated
+- **string**: a unicode string. Example values: `Hello`, `Hello world!`, `español`, `తెలుగు`
+- **character**: a unicode code point. Example values: `n`, `ñ`, `త`
+- **null**: This type is used when a data type needs to be specified but no actual value needs to be communicated. For example, an enum (described below) that represents a simple choice between multiple options, with no associated data with each. `null` is the only value of this type.
 
 ### Data structures
 
@@ -54,7 +54,7 @@ These types are built out of other types.
 - **struct[field1: T1, field2: T2, ... ]**: a value consisting of one value from each of the types T1, T2, ...
 - **enum[case1:T1 / case2:T2 / ... ]**: a value that could be any one of the types T1, T2, ... . (If all the types are null, this represents a simple choice between multiple cases.)
 
-Each of these is not just one type, but a whole category of types. array[integer] is a different type than array[string]. Also data structures can be built out of other data structures, like `struct[foo: enum[bar: integer / baz: boolean], qux: array[array[string]]>`
+Each of these is not just one type, but a whole category of types. array[integer] is a different type than array[string]. Also data structures can be built out of other data structures, like `struct[foo: enum[bar: integer / baz: boolean], qux: array[array[string]]]`.
 
 ## Blocks
 
