@@ -59,22 +59,22 @@ Each of these is not just one type, but a whole category of types. array[integer
 ## Blocks
 
 - _primitive literals_
-  - integer literal
+  - integer literal ✅
   - boolean literal
   - string literal
   - character literal
 - _data structure literals_
-  - array literal
+  - array literal ✅
   - struct literal
   - enum literal
 - struct field getter
-- function call
+- function call ✅
 - function literal
 - _for use inside function literals_
   - argument
   - return
 - definition
-- reference
+- reference ✅
 
 
 # Implementation
