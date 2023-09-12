@@ -2,7 +2,7 @@ A program consists of multiple connected blocks. There is a variety of different
 
 # Flow of data
 
-Blocks can accept values as input and produce values as output. The connections between blocks move these values from block to block. Every block produces exactly one value as output. Some blocks accept zero or more values as input, depending on the type of block.
+Blocks can accept values as input and produce values as output. Every value has one of various [value types](Value-Types). The connections between blocks move these values from block to block. Every block produces exactly one value as output. Some blocks accept zero or more values as input, depending on the [type of block](Types-of-Blocks).
 
 # Connections
 
