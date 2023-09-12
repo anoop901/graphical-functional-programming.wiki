@@ -1,0 +1,17 @@
+- _primitive literals_
+  - integer literal ✅
+  - boolean literal
+  - string literal
+  - character literal
+- _data structure literals_
+  - array literal ✅
+  - struct literal
+  - enum literal
+- struct field getter
+- function call ✅
+- function literal
+- _for use inside function literals_
+  - argument
+  - return
+- definition
+- reference ✅
