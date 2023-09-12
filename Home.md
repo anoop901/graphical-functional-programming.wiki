@@ -1,3 +1,3 @@
-Welcome to the GraphicalFunctionalProgramming wiki!
+Graphical Functional Programming allows the user to create computer programs by putting together blocks (as opposed to by typing code). Graphical Functional Programming is capable of creating programs for processing data that would traditionally be written in a code-based programming language. These programs are structured using the principles of [functional programming](https://en.wikipedia.org/wiki/Functional_programming).
 
 [[Design]]
