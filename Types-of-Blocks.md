@@ -11,7 +11,7 @@
 - struct literal
 - enum literal
 
-# Function related blocks
+# Function related
 
 - function call ✅
 - function literal
@@ -20,7 +20,7 @@
 - argument
 - return
 
-# Named value related blocks
+# Named value related
 
 - definition
 - reference ✅
