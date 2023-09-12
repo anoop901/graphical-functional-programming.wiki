@@ -1,4 +1,4 @@
-A program consists of multiple connected blocks. There are [many types of blocks available](Types of Blocks).
+A program consists of multiple connected blocks. There is a variety of different [types of blocks](Types-of-Blocks) available in Graphical Functional Programming.
 
 # Flow of data
 
